@@ -1,73 +1,75 @@
-# Metaheurísticas para Optimización
+# Metaheuristics for Optimization
 
-## **Colaboradores**
+*[Leer en español](README.es.md)*
+
+## **Contributors**
 - [Poncho_ajmv](https://github.com/poncho-ajmv)
 - [rcardocg](https://github.com/rcardocg)
 - [JoseEspanaD](https://github.com/JoseEspanaD)
 - [LesterHernandez](https://github.com/LesterHernandez)
 - [CrisIsaac-SH](https://github.com/CrisIsaac-SH)
 
-Las tres primeras personas en venir con nosotros y decir que es "ad hoc" se ganan unas galletas caseras.
-## Introducción
-Las metaheurísticas son estrategias de optimización utilizadas para resolver problemas complejos donde encontrar una solución óptima exacta sería computacionalmente costoso o ineficiente. A diferencia de los métodos de búsqueda local, las metaheurísticas permiten explorar el espacio de soluciones de manera más amplia y evitar quedar atrapadas en óptimos locales.
+The first three people to come to us and say what "ad hoc" means win some homemade cookies.
+## Introduction
+Metaheuristics are optimization strategies for complex problems where finding an exact optimal solution would be computationally expensive or inefficient. Unlike local search methods, metaheuristics explore the solution space more broadly and avoid getting trapped in local optima.
 
-Este repositorio contiene implementaciones de diversas metaheurísticas aplicadas a problemas de optimización, incluyendo:
-- **Búsqueda Tabú**
-- **Templado Simulado**
-- **Algoritmos Genéticos**
+This repository contains implementations of several metaheuristics applied to optimization problems, including:
+- **Tabu Search**
+- **Simulated Annealing**
+- **Genetic Algorithms**
 
-## Metaheurísticas Implementadas
-### 1. Búsqueda Tabú
-La búsqueda tabú es un algoritmo basado en la mejora de soluciones mediante la exploración local, con mecanismos para evitar ciclos repetitivos y mejorar la búsqueda.
-#### Características clave:
-- Usa una **lista tabú** para evitar retrocesos inmediatos.
-- Explora soluciones vecinas y permite moverse a soluciones peores temporalmente.
-- Mejora la capacidad de escapar de óptimos locales.
+## Implemented metaheuristics
+### 1. Tabu Search
+Tabu search improves solutions through local exploration, with mechanisms that prevent repetitive cycles and make the search more effective.
+#### Key features:
+- Uses a **tabu list** to avoid immediately going back.
+- Explores neighboring solutions and temporarily allows moves to worse ones.
+- Escapes local optima more easily.
 
-### 2. Templado Simulado
-El templado simulado se basa en el proceso de enfriamiento de los metales para aceptar soluciones subóptimas en etapas tempranas, mejorando la exploración global.
+### 2. Simulated Annealing
+Simulated annealing is based on the cooling process of metals. It accepts suboptimal solutions in the early stages, which improves global exploration.
 
-#### Características clave:
-- Controlado por un **parámetro de temperatura** que decrece gradualmente.
-- Permite aceptar soluciones peores al principio para evitar óptimos locales.
-- Utiliza una función de probabilidad para tomar decisiones de aceptación de nuevas soluciones.
+#### Key features:
+- Controlled by a **temperature parameter** that decreases gradually.
+- Accepts worse solutions at the beginning to avoid local optima.
+- Uses a probability function to decide whether to accept new solutions.
 
-### 3. Algoritmos Genéticos
-Los algoritmos genéticos (AG) imitan la evolución biológica mediante la selección natural, cruzamiento y mutación para mejorar soluciones a través de generaciones.
-#### Características clave:
-- Usa una **población de soluciones** que evoluciona iterativamente.
-- Se aplican operadores de **selección, cruce y mutación**.
-- Balancea exploración y explotación para mejorar la calidad de las soluciones.
+### 3. Genetic Algorithms
+Genetic algorithms (GA) imitate biological evolution through natural selection, crossover and mutation to improve solutions over generations.
+#### Key features:
+- Uses a **population of solutions** that evolves iteratively.
+- Applies **selection, crossover and mutation** operators.
+- Balances exploration and exploitation to improve solution quality.
 
-## Aplicaciones
-Las metaheurísticas tienen aplicaciones en diversos campos, como:
-- **Optimización de rutas**: Problema del Viajante (TSP), logística y transporte.
-- **Diseño de circuitos electrónicos**: Minimizar movimientos en manufactura.
-- **Planificación y programación**: Asignación de tareas y recursos.
+## Applications
+Metaheuristics are used in many fields, such as:
+- **Route optimization**: Travelling Salesman Problem (TSP), logistics and transport.
+- **Electronic circuit design**: minimizing movements in manufacturing.
+- **Planning and scheduling**: assigning tasks and resources.
 
-## Estructura del Repositorio
-- `busqueda_tabu.py` - Implementación de la Búsqueda Tabú.
-- `busquedatabunoresticciones.py` - Implementación de la Búsqueda Tabú sin restricciones.
-- `templado_simulado.py` - Implementación del Templado Simulado sin animacion.
-- `animaciontempladosimulado.py` - Implementación del Templado Simulado con algoritmo.
-- `algoritmo_genetico.py` - Implementación de Algoritmos Genéticos.
-- `README.md` - Este documento.
+## Repository structure
+- `busquedatabu.py` - Tabu Search implementation.
+- `busquedatabunoresticciones.py` - Tabu Search implementation without constraints.
+- `templadosimulado.py` - Simulated Annealing implementation without animation.
+- `animaciontempladosimulado.py` - Simulated Annealing implementation with animation.
+- `algorimtogentetico.py` - Genetic Algorithms implementation.
+- `README.md` - This document.
 
-## Uso
-Para ejecutar cualquiera de las implementaciones, simplemente ejecuta:
+## Usage
+To run any of the implementations:
 ```bash
-python nombre_del_script.py
+python script_name.py
 ```
-Asegúrate de tener instaladas las dependencias necesarias.
+Make sure you have the required dependencies installed.
 
-## Recursos
-Para mayor información, revisa los siguientes recursos:
-- [Video sobre el Problema del Viajante](https://www.youtube.com/watch?v=yGvYQYKdmeU)
-- [Metaheurísticas en optimización](https://www.youtube.com/watch?v=K88hTnzo-tI)
+## Resources
+For more information, see:
+- [Video about the Travelling Salesman Problem](https://www.youtube.com/watch?v=yGvYQYKdmeU)
+- [Metaheuristics in optimization](https://www.youtube.com/watch?v=K88hTnzo-tI)
 
-## Contribuciones
-Las contribuciones son bienvenidas. Puedes enviar un _pull request_ con mejoras o nuevas implementaciones.
+## Contributing
+Contributions are welcome. You can send a _pull request_ with improvements or new implementations.
 
 
-## Licencia
-Este proyecto está bajo la licencia MIT. Puedes usarlo libremente para propósitos educativos y de investigación.
+## License
+This project is under the MIT license. You can use it freely for educational and research purposes.
